@@ -4,7 +4,7 @@
 
 以下のURLから閲覧できます。
 
-https://vipprog.net/wiki/
+https://vipprog.net/
 
 ## Contributing
 小さな誤字/脱字/スペルミスについてでも、Issue や Pull Request を歓迎しています。

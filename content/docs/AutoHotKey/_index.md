@@ -173,7 +173,7 @@ A：これらの文字の2バイト目が、AHKのエスケープ文字である
 
 <dl>
   <dt>A.</dt>
-  <dd><a href="/wiki/docs/AutoHotKey#Compile_AHK2">Compile_AHK II</a> を試してみて下さい（08年12月14日現在）。"No UPX"オプションがあるので、UPXで圧縮しないでコンパイルしてみて下さい。</dd>
+  <dd><a href="/docs/AutoHotKey#Compile_AHK2">Compile_AHK II</a> を試してみて下さい（08年12月14日現在）。"No UPX"オプションがあるので、UPXで圧縮しないでコンパイルしてみて下さい。</dd>
 </dl>
 
 もしかしたら改善されるかもしれません。<br />

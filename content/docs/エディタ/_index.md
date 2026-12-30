@@ -24,7 +24,7 @@ draft: false
 
 
 <dl>
-  <dt><a href="/wiki/docs/エディタ/vim">vim</a></dt>
+  <dt><a href="/docs/エディタ/vim">vim</a></dt>
   <dd>上の新しいバージョンだと思っておけばおｋ（違うけど）</dd>
 </dl>
 
@@ -79,7 +79,7 @@ Lisp言語の処理系が組み込まれているのが特徴
 ### Windows {#vdcde87c}
 
 <dl>
-  <dt><a href="/wiki/docs/エディタ/notepad">メモ帳（notepad）</a></dt>
+  <dt><a href="/docs/エディタ/notepad">メモ帳（notepad）</a></dt>
   <dd>Windowsに標準搭載</dd>
 </dl>
 

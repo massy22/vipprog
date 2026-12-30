@@ -1,4 +1,4 @@
-baseURL: 'https://vipprog.net/wiki/'
+baseURL: 'https://vipprog.net/'
 languageCode: 'ja-jp'
 defaultContentLanguage: 'ja'
 title: 'プログラミングスレまとめ in VIP'
@@ -28,10 +28,10 @@ params:
   BookToC: true
   BookMenuBundle: '/menu'
   BookSection: 'docs'
-  BookRepo: 'https://github.com/massy22/vipprog-wiki'
+  BookRepo: 'https://github.com/massy22/vipprog'
   BookEditPath: 'edit/main'
-  BookEditLink: 'https://github.com/massy22/vipprog-wiki/edit/main/{{ .Path }}'
-  BookLastChangeLink: 'https://github.com/massy22/vipprog-wiki/commit/{{ .GitInfo.Hash }}'
+  BookEditLink: 'https://github.com/massy22/vipprog/edit/main/{{ .Path }}'
+  BookLastChangeLink: 'https://github.com/massy22/vipprog/commit/{{ .GitInfo.Hash }}'
   BookDateFormat: '2006-01-02'
   BookSearch: true
   BookComments: false

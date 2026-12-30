@@ -139,7 +139,7 @@ GOF(Gang of Four)と言う偉い人達が纏めたOOPの良い設計です。<br
 
 
 <dl>
-  <dt><a href="/wiki/docs/動画リンク集#k9ebb35f">動画リンク集 - OOP</a></dt>
+  <dt><a href="/docs/動画リンク集#k9ebb35f">動画リンク集 - OOP</a></dt>
   <dd></dd>
 </dl>
 

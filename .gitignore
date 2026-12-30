@@ -33,3 +33,7 @@ net2ftp*.zip
 /lib/
 /plugin/
 /skin/
+
+# Cloudflare Wrangler / Node
+/.wrangler/
+/node_modules/

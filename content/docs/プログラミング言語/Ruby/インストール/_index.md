@@ -106,7 +106,7 @@ Cygwinもアリでしょうが、MinGWでコンパイルした拡張ライブラ
 
 <dl>
   <dt>IronRuby</dt>
-  <dd><a href="/wiki/docs/プログラミング言語/IronPython">IronPython</a>のように、Silverlight上のMS製Ruby処理系。</dd>
+  <dd><a href="/docs/プログラミング言語/IronPython">IronPython</a>のように、Silverlight上のMS製Ruby処理系。</dd>
   <dt>NetBeans</dt>
   <dd>Java製IDE。JRubyでRubyも開発できる。</dd>
   <dt>Rubinius</dt>

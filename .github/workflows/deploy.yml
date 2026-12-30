@@ -8,11 +8,21 @@ on:
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
         with:
           submodules: recursive
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies & test Worker
+        run: |
+          npm ci
+          npm test
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
@@ -23,18 +33,8 @@ jobs:
       - name: Build
         run: hugo --minify
 
-      - name: Copy .htaccess to public directory
-        run: cp .htaccess public/
-
-      - name: List output files
-        run: ls -la public/
-
-      - name: FTP-Deploy-Action
-        uses: SamKirkland/FTP-Deploy-Action@2.0.0
-        env:
-          FTP_SERVER: ${{ secrets.FTP_SERVER }}
-          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
-          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-          LOCAL_DIR: public
-          REMOTE_DIR: /public_html/vipprog.net/wiki
-          ARGS: --delete  --parallel=10
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
